@@ -85,3 +85,5 @@ flisk down
 </p>
 
 (Full service tables and details preserved from original README.)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks, and pull requests.
