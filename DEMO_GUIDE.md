@@ -333,7 +333,7 @@ docker ps
 
 ### Flisk CLI Not Found
 **Issue:** `flisk` command not available
-**Solution:** Install Flisk CLI per documentation at https://github.com/flisk-sh/flisk
+**Solution:** Install Flisk CLI per documentation at https://github.com/flisk-sh/flisk-cli
 
 ### Services Not Starting
 **Issue:** Services remain in red/yellow state in Tilt UI
@@ -419,7 +419,7 @@ The demo is designed to be technically impressive while remaining accessible to 
 ## Additional Resources
 
 - **Full Documentation:** https://github.com/flisk-sh/flisk-erp-system
-- **Flisk CLI:** https://github.com/flisk-sh/flisk
+- **Flisk CLI:** https://github.com/flisk-sh/flisk-cli
 - **Sales Pitch:** See SALES_PITCH.md for executive presentation
 - **Technical Architecture:** Contact for deep-dive technical session
 

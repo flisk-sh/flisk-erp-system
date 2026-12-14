@@ -1,7 +1,7 @@
 # Flisk Enterprise ERP System Tiltfile
 # 100 Microservices Across Finance, HR, Inventory, Sales, Manufacturing, Supply Chain, Analytics
 
-v1alpha1.extension_repo(name='flisk-cli', url='https://github.com/flisk-sh/flisk')
+v1alpha1.extension_repo(name='flisk-cli', url='https://github.com/flisk-sh/flisk-cli')
 v1alpha1.extension(name='flisk-cli', repo_name='flisk-cli', repo_path='')
 
 load('ext://flisk-cli', 'Utils', 'Manifest', 'Config')
