@@ -1,6 +1,12 @@
 {
   "name": "sales-performance-api",
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/flisk-erp-system.git",
+    "directory": "services/sales/sales-performance-api"
+  },
   "type": "module",
   "scripts": {
     "dev": "bun run src/index.ts",

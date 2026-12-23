@@ -1,6 +1,12 @@
 {
   "name": "supplier-management-api",
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/flisk-erp-system.git",
+    "directory": "services/supply_chain/supplier-management-api"
+  },
   "type": "module",
   "scripts": {
     "dev": "bun run src/index.ts",
