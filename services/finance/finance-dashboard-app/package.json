@@ -1,6 +1,12 @@
 {
   "name": "finance-dashboard-app",
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/flisk-erp-system.git",
+    "directory": "services/finance/finance-dashboard-app"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

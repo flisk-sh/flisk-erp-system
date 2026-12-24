@@ -1,6 +1,12 @@
 {
   "name": "bi-dashboard-app",
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/flisk-erp-system.git",
+    "directory": "services/analytics/bi-dashboard-app"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
